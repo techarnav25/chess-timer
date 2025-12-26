@@ -1,0 +1,179 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #e9ecef;
+    padding: 10px;  /* Added padding for mobile view */
+}
+
+.timer-container {
+    display: flex;
+    flex-direction: column;  /* Stacks timers vertically */
+    gap: 20px;  /* Space between timers */
+    width: 100%;
+    max-width: 400px;  /* Limits width for better mobile view */
+}
+
+.timer {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #343a40;
+}
+
+input {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;  /* Space buttons evenly */
+    margin: 10px 0;  /* Margin for better spacing */
+}
+
+.action-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 30%;  /* Ensures buttons fit side by side */
+}
+
+.action-button:hover {
+    background-color: #0056b3;
+}
+
+.time {
+    font-size: 3em;
+    margin: 20px 0;
+    color: #28a745;
+}
+
+.big-button {
+    background-color: #dc3545;  /* Red color */
+    padding: 15px;
+    font-size: 1.5em;  /* Increased font size */
+    border-radius: 5px;
+    width: 100%;
+}
+
+.big-button:hover {
+    background-color: #c82333;  /* Darker red on hover */
+}
+.player-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #212529;
+}
+
+.edit-name-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+    padding: 4px;
+}
+
+.edit-name-btn:hover {
+    transform: scale(1.1);
+}
+/* Rotate entire Player 1 box for opposite seating */
+#player1 {
+    transform: rotate(180deg);
+}
+.set-time {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+}
+
+.set-time input {
+    flex: 2;
+}
+
+.set-time select {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ced4da;
+}
+
+.set-time button {
+    flex: 1;
+}
+.set-time {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+}
+
+.set-time input,
+.set-time select,
+.set-time button {
+    flex: 1;               /* ✅ equal width */
+    height: 42px;          /* ✅ equal height */
+    box-sizing: border-box;
+}
+.set-time {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+    align-items: center;   /* 🔧 FIX: vertical alignment */
+}
+
+.set-time input,
+.set-time select,
+.set-time button {
+    flex: 1;
+    height: 42px;
+    box-sizing: border-box;
+    margin: 0;             /* 🔧 remove default margins */
+}
+.player-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.player-title span {
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 1.1em;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, #f4550cf3, #ec3507);
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(9, 9, 36, 0.363);
+    white-space: nowrap;
+}
+/* Clean & lightweight player name style */
+.player-title span {
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    background-color: #f1f3f5;
+    color: hsl(213, 82%, 98%);
+    border: 1px solid #dee2e6;
+    box-shadow: none;        /* ❌ remove heaviness */
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="timer-container">
+        <div class="timer" id="player1">
+            <h2 class="player-title">
+    <span id="player1Name">Player 1</span>
+    <button class="edit-name-btn" onclick="editPlayerName(1)">✏️</button>
+</h2>
+           <div class="set-time">
+    <input type="number" id="setTime1" placeholder="Set Time" min="1">
+    <select id="timeUnit1">
+        <option value="min" selected>Min</option>
+        <option value="hr">Hr</option>
+        <option value="sec">Sec</option>
+    </select>
+    <button onclick="setTimer(1)">Set</button>
+</div>
+
+            <div class="time" id="time1">HH:MM:SS</div>
+            <div class="button-group">
+                <button class="action-button" onclick="startTimer(1)">Start</button>
+                <button class="action-button" onclick="pauseTimer(1)">Pause</button>
+                <button class="action-button" onclick="resetTimer(1)">Reset</button>
+            </div>
+            <button class="big-button red-button" onclick="startOpponentTimer(2)">Stop</button>
+        </div>
+        <div class="timer" id="player2">
+            <h2 class="player-title">
+    <span id="player2Name">Player 2</span>
+    <button class="edit-name-btn" onclick="editPlayerName(2)">✏️</button>
+</h2>
+
+            <div class="set-time">
+    <input type="number" id="setTime2" placeholder="Set Time" min="1">
+    <select id="timeUnit2">
+        <option value="min" selected>Min</option>
+        <option value="hr">Hr</option>
+        <option value="sec">Sec</option>
+    </select>
+    <button onclick="setTimer(2)">Set</button>
+</div>
+
+            <div class="time" id="time2">HH:MM:SS</div>
+            <div class="button-group">
+                <button class="action-button" onclick="startTimer(2)">Start</button>
+                <button class="action-button" onclick="pauseTimer(2)">Pause</button>
+                <button class="action-button" onclick="resetTimer(2)">Reset</button>
+            </div>
+            <button class="big-button red-button" onclick="startOpponentTimer(1)">Stop</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
